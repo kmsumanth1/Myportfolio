@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link re1="stylesheet" href="style.css">
+    <!-- Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title -->
+    <title>K M Sumanth | Portfolio</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font (optional, modern look) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ================= NAVIGATION BAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-info" href="#home">K M Sumanth</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- ================= HEADER / HOME SECTION ================= -->
+    <header id="home">
+        <h1>K M Sumanth</h1>
+        <h2>CSE (AI & ML) Student | Java & Web Developer</h2>
+        <p>
+            A diligent Computer Science undergraduate passionate about building
+            responsive web applications and solving real-world problems.
+        </p>
+        <a href="#projects">View My Work</a>
+    </header>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering (AI & ML)
+            at Mohan Babu University with a CGPA of 9.07. I am interested in
+            Java development and modern web technologies.
+        </p>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="container text-center">
+    <h2>Skills</h2>
+
+    <div class="row g-4 mt-4">
+
+        <!-- Programming Languages -->
+        <div class="col-md-4">
+            <div class="card bg-dark text-light h-100 p-4">
+                <h5 class="text-info">Programming</h5>
+                <p>Java</p>
+                <p>JavaScript</p>
+            </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="col-md-4">
+            <div class="card bg-dark text-light h-100 p-4">
+                <h5 class="text-info">Web Technologies</h5>
+                <p>HTML5</p>
+                <p>CSS3</p>
+                <p>Bootstrap</p>
+            </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="col-md-4">
+            <div class="card bg-dark text-light h-100 p-4">
+                <h5 class="text-info">Databases</h5>
+                <p>SQL (MySQL)</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+   <section id="projects" class="container">
+    <h2>Projects</h2>
+
+    <div class="row g-4 mt-4">
+
+        <div class="col-md-6">
+            <div class="card bg-dark text-light h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-info">Amazon Clone</h5>
+                    <p class="card-text">
+                        Responsive e-commerce frontend using HTML, CSS, and JavaScript.
+                    </p>
+                    <span class="badge bg-info text-dark">HTML</span>
+                    <span class="badge bg-info text-dark">CSS</span>
+                    <span class="badge bg-info text-dark">JavaScript</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card bg-dark text-light h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-info">Smart Parking System</h5>
+                    <p class="card-text">
+                        Full-stack system with real-time booking using Java and SQL.
+                    </p>
+                    <span class="badge bg-info text-dark">Java</span>
+                    <span class="badge bg-info text-dark">SQL</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= INTERNSHIP & CERTIFICATIONS ================= -->
+<section id="experience">
+    <h2>Internship & Certifications</h2>
+
+    <div class="experience-container">
+
+        <div class="experience-card">
+            <h3>Java Developer Intern – EDUSKILL</h3>
+            <p>
+                Worked on backend development using Java and Spark Framework.
+                Implemented database interactions using MySQL and managed code
+                using Git and GitHub.
+            </p>
+        </div>
+
+        <div class="experience-card">
+            <h3>Certifications</h3>
+            <ul>
+                <li>Java – AICTE Eduskills</li>
+                <li>HTML – Great Learning</li>
+                <li>CSS – Great Learning</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+ <!-- ================= CONTACT SECTION ================= -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="formStatus"></p>
+    </form>
+</section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 K M Sumanth | Portfolio Website</p>
+    </footer>
+<script src="script.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
